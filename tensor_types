@@ -1,0 +1,20 @@
+import tensorflow as tf
+
+intt = tf.constant(5)
+
+op1 = tf.constant(2)
+
+op2 = tf.constant(4)
+
+strr = tf.constant('Letras')
+
+sessionn = tf.Session()
+
+arrayy = tf.constant([1,2,3])
+
+matrixx = tf.constant([[1,2,3],[4,8,12]])
+
+mull = tf.multiply(op1,op2)
+
+addd = tf.add(op1,op2)
+
